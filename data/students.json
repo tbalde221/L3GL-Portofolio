@@ -1,4 +1,3 @@
-
 [
   {
     "name": "Thierno Baldé",
@@ -20,5 +19,38 @@
     "github": "https://github.com/Abdel2103dijv",
     "linkedin": ""
   },
-  { "name": "Ibrahima Ba", "folder": "IbrahimaBa", "description": "Étudiant en Licence professionnelle de Génie logiciel à l\u2019ISI Dakar. Développement web et applications.", "photo": "students/IbrahimaBa/img/photo.jpg", "portfolio": "students/IbrahimaBa/index.html", "skills": ["Python", "Flask", "Java", "HTML", "CSS", "JavaScript", "WordPress"], "github": "https://github.com/Brahimdiaz1O", "linkedin": "https://www.linkedin.com/in/ibrahima-ba-3a8739372" }
+  {
+    "name": "Ibrahima Ba",
+    "folder": "IbrahimaBa",
+    "description": "Étudiant en Licence professionnelle de Génie logiciel à l’ISI Dakar. Développement web et applications.",
+    "photo": "students/IbrahimaBa/img/photo.jpg",
+    "portfolio": "students/IbrahimaBa/index.html",
+    "skills": [
+      "Python",
+      "Flask",
+      "Java",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "WordPress"
+    ],
+    "github": "https://github.com/Brahimdiaz1O",
+    "linkedin": "https://www.linkedin.com/in/ibrahima-ba-3a8739372"
+  },
+  {
+    "name": "Baye Dame Kobar",
+    "folder": "baye-dame-kobar",
+    "description": "Étudiant en Génie Logiciel | Développeur web",
+    "photo": "students/baye-dame-kobar/images/logo.png",
+    "portfolio": "students/baye-dame-kobar/index.html",
+    "skills": [
+      "JavaScript",
+      "Python",
+      "PHP",
+      "React",
+      "WordPress"
+    ],
+    "github": "https://github.com/Bayejunior-kbr",
+    "linkedin": ""
+  }
 ]
