@@ -52,5 +52,15 @@
     ],
     "github": "https://github.com/Bayejunior-kbr",
     "linkedin": ""
+  },
+  {
+    "name": "Maman Rokhaya Diedhiou",
+    "folder": "Maman_Rokhaya_Diedhiou",
+    "description": "Étudiante en L3 Génie Logiciel",
+    "photo": "",
+    "portfolio": "students/Maman_Rokhaya_Diedhiou/index.html",
+    "skills": ["HTML", "CSS", "JavaScript"],
+    "github": "https://github.com/maman-rokhaya",
+    "linkedin": ""
   }
 ]
